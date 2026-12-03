@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Seeing Through Touch: simulation code"
+authors:
+  - family-names: Damari
+    given-names: Ido N.
+    affiliation: "Department of Clinical Psychology, Teachers College, Columbia University"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/USERNAME/seeing-through-touch"
